@@ -125,7 +125,7 @@ public class AudioWaveView extends View {
 
         if (attrs != null) {
             TypedArray ta = getContext().obtainStyledAttributes(attrs, R.styleable.waveView);
-            mOffset = ta.getInt(R.styleable.waveView_waveOffset, dip2px(context, -11));
+            mOffset = ta.getInt(R.styleable.waveView_waveOffset1, dip2px(context, -11));
             mWaveColor = ta.getColor(R.styleable.waveView_waveColor, Color.WHITE);
             mWaveCount = ta.getInt(R.styleable.waveView_waveCount, 2);
             ta.recycle();
